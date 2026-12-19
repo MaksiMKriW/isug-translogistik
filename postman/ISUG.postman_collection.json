@@ -1,0 +1,12 @@
+{
+  "info": {"name": "ИСУГ ТрансЛогистик", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name": "Создать клиента", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"company\":\"ООО Ромашка\",\"contact_name\":\"Иванов\",\"phone\":\"+79001112233\",\"email\":\"ivanov@mail.ru\"}"}, "url": "http://127.0.0.1:8000/clients"}},
+    {"name": "Создать водителя", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"full_name\":\"Петров Пётр\",\"license_number\":\"77AB123456\",\"license_expires\":\"2028-06-01\",\"phone\":\"+79004445566\"}"}, "url": "http://127.0.0.1:8000/drivers"}},
+    {"name": "Создать машину", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"plate\":\"А123ВС33\",\"model\":\"ГАЗель\",\"capacity_kg\":1500}"}, "url": "http://127.0.0.1:8000/vehicles"}},
+    {"name": "Создать рейс", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"origin\":\"Владимир\",\"destination\":\"Москва\",\"cargo_weight\":800,\"client_id\":1}"}, "url": "http://127.0.0.1:8000/trips"}},
+    {"name": "Назначить рейс", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"driver_id\":1,\"vehicle_id\":1}"}, "url": "http://127.0.0.1:8000/trips/1/assign"}},
+    {"name": "Принять рейс", "request": {"method": "POST", "header": [], "url": "http://127.0.0.1:8000/trips/1/accept"}},
+    {"name": "Список рейсов", "request": {"method": "GET", "header": [], "url": "http://127.0.0.1:8000/trips"}}
+  ]
+}
